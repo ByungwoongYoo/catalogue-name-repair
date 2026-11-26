@@ -1,0 +1,9 @@
+record_id,old_spelling,status,candidate_count,candidate,in_later_record
+five,Alpha NA,already_listed,0,,
+four,Sola mina,already_listed,0,,
+one,Abela cali,unique,1,Abelana cali,true
+seven,Abela cali,unique,1,Abelana cali,false
+seven,Sola mina,already_listed,0,,
+six,Dela rera,unique,1,Delana renara,true
+three,Oluma viris,no_candidate,0,,
+two,Etura solis,ambiguous,2,,
